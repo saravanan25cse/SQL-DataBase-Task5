@@ -1,0 +1,35 @@
+CREATE TABLE Students (
+    student_id INTEGER PRIMARY KEY,
+    student_name TEXT,
+    department TEXT,
+    age INTEGER
+);
+
+CREATE TABLE Courses (
+    course_id INTEGER PRIMARY KEY,
+    course_name TEXT,
+    credits INTEGER
+);
+
+CREATE TABLE Enrollments (
+    enrollment_id INTEGER PRIMARY KEY,
+    student_id INTEGER,
+    course_id INTEGER
+);
+
+INSERT INTO Students VALUES
+(101, 'Arun', 'CSE', 19),
+(102, 'Bala', 'ECE', 20),
+(103, 'Divya', 'IT', 19),
+(104, 'Kumar', 'CSE', 21),
+(105, 'Priya', 'ECE', 18);
+
+INSERT INTO Courses VALUES
+(201, 'Java', 4),
+(202, 'Python', 3),
+(203, 'Database', 4);
+
+INSERT INTO Enrollments VALUES
+(1, 101, 201),
+(2, 102, 202),
+(3, 103, 201);
